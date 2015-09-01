@@ -39,7 +39,7 @@ Don't see the topic that you'd like to learn more about? Open an [issue](https:/
 * [[API Errors]]
 
 ### Specialty Services
-* [[Mumble Link] ]
+* [[Mumble Link]]
 * [[Chat Links]]
 
 ### Optional Topics
