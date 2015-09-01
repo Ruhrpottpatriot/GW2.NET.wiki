@@ -4,7 +4,7 @@ GW2.NET can convert chat links between text and managed CLR objects. Each known 
 ## How to
 The conversion system is the same for each chat link type. You can access converters via a static property named `ChatLink.Factory`.
 
-*Example*: Generating an item chat link
+### Generating an item chat link
 
 ```
 int tribalBowId = 38875;
@@ -16,7 +16,7 @@ ChatLink chatLink = ChatLink.Factory.EncodeItem(itemId: tribalBowId, quantity: 1
 Console.WriteLine(chatLink);
 ```
 
-*Example*: decoding an item chat link
+### Decoding an item chat link
 
 ```
 // The ChatLinkFactory class can also convert base64-encoded text to ChatLink objects
