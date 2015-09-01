@@ -1,0 +1,2 @@
+The JSON serialisation and Deserialisation is done via the third party library [Json.Net](https://json.codeplex.com) ([Documentation](http://james.newtonking.com/projects/json/help/index.html))
+The library was installed via the Nu-Get package manager and should be updated the same way.
