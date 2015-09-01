@@ -1,7 +1,7 @@
 ## Quickstart
 The preferred and fastest way to add GW2.NET to your project is via NuGet. NuGet is a Visual Studio extension that makes it easy to add, remove, and update libraries and tools in Visual Studio projects that use the .NET Framework.
 
-!! Installing the Package
+### Installing the Package
 Install the [latest version](http://nuget.codeplex.com/wikipage?title=Getting%20Started&referringTitle=Home) of NuGet, open the Package Manager Console and type:
 
 ```
