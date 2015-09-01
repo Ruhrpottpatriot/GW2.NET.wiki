@@ -1,0 +1,1 @@
+Directly after ArenaNet opened their Guild Wars 2 api for public use this project was brought to life. The goal from the very beginning was to provide users with a complete and easy to use wrapper for said api. It was to provide extensive documentation. Currently GW2.NET is 441kB big, with focus to make it even faster.
