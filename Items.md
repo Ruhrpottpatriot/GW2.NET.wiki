@@ -97,7 +97,6 @@ var shoulders = armors.OfType<Shoulders>();
 ### Cheat Sheet
 Below is a quick reference of the item inheritance tree.
 
-```
 Item
 * Armor
   * AquaticHelm
@@ -190,4 +189,3 @@ Item
   * TwoHandedToyWeapon
   * UnknownWeapon
   * WarHorn
-```
