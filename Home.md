@@ -25,7 +25,7 @@ FactoryForV2 v2 = GW2.V2;
 
 See also:
 * [[Intoduction]]
-* [[Obtaining GW2.NET]]
+* [[Obtaining and Contributing]]
 
 ## Documentation
 Don't see the topic that you'd like to learn more about? Open an [issue](https://github.com/Ruhrpottpatriot/gw2dotnet/issues).
