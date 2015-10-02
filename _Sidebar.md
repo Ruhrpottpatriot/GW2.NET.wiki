@@ -14,5 +14,6 @@
   * [[Chat Links]]
 
 * Optional Topics
+  * [[Stylecop.Analyzers]]
   * [[Code Style]]
   * [[JSON (De-)Serialisation]]
