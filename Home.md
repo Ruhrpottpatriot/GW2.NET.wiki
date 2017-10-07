@@ -16,11 +16,11 @@ If you are not comfortable with the console you an also download it via the grap
 
 Installing via NuGet also takes care of any references you normally would need to import manually. After the installation you can simply import the **GW2.NET** namespace via `import GW2NET;` and start coding.
 
-To actually use the code, there is a facade class aptly named *GW2* in the root namespace.
+To actually use the code, there is a facade class aptly named *GW2Bootstrapper* in the root namespace.
 
 ```
-FactoryForV1 v1 = GW2.V1;
-FactoryForV2 v2 = GW2.V2;
+FactoryForV1 v1 = GW2Bootstrapper.V1;
+FactoryForV2 v2 = GW2Bootstrapper.V2;
 ```
 
 See also:
